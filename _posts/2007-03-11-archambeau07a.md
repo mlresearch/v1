@@ -23,6 +23,7 @@ lastpage: 16
 page: 1-16
 order: 1
 cycles: false
+bibtex_author: Archambeau, Cedric and Cornford, Dan and Opper, Manfred and Shawe-Taylor, John
 author:
 - given: Cedric
   family: Archambeau
